@@ -1,0 +1,216 @@
+
+
+* {
+
+margin: 0;
+
+padding: 0;
+
+box-sizing: border-box;
+
+}
+
+
+
+body {
+
+font-family: 'Segoe UI', sans-serif;
+
+background: #f9f9f9;
+
+color: #333;
+
+line-height: 1.6;
+
+}
+
+
+
+header {
+
+background-color: #003366;
+
+color: #fff;
+
+padding: 80px 20px;
+
+text-align: center;
+
+}
+
+
+
+header h1 {
+
+font-size: 3rem;
+
+margin-bottom: 10px;
+
+}
+
+
+
+header p {
+
+font-size: 1.2rem;
+
+color: #ddd;
+
+}
+
+
+
+section {
+
+padding: 60px 20px;
+
+max-width: 1100px;
+
+margin: auto;
+
+}
+
+
+
+.about, .services, .media, .contact {
+
+margin-bottom: 60px;
+
+}
+
+
+
+h2 {
+
+font-size: 2rem;
+
+margin-bottom: 20px;
+
+color: #003366;
+
+}
+
+
+
+.about-content, .media-content {
+
+display: flex;
+
+flex-wrap: wrap;
+
+gap: 30px;
+
+align-items: center;
+
+}
+
+
+
+.about-content img,
+
+.media-content video {
+
+width: 100%;
+
+max-width: 500px;
+
+border-radius: 10px;
+
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+
+
+
+.about-text,
+
+.media-text {
+
+flex: 1;
+
+min-width: 250px;
+
+}
+
+
+
+.services-list {
+
+display: flex;
+
+flex-wrap: wrap;
+
+gap: 20px;
+
+}
+
+
+
+.service {
+
+background: white;
+
+padding: 20px;
+
+flex: 1;
+
+min-width: 280px;
+
+border-radius: 8px;
+
+box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+
+}
+
+
+
+.contact {
+
+background: #003366;
+
+color: white;
+
+text-align: center;
+
+padding: 40px 20px;
+
+border-radius: 10px;
+
+}
+
+
+
+.contact p {
+
+margin: 10px 0;
+
+}
+
+
+
+footer {
+
+text-align: center;
+
+padding: 20px;
+
+font-size: 0.9rem;
+
+background: #001a33;
+
+color: #aaa;
+
+}
+
+
+
+@media (max-width: 768px) {
+
+.about-content, .media-content {
+
+flex-direction: column;
+
+}
+
+}
+
